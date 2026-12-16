@@ -819,6 +819,15 @@ body.light-mode .progress-track {
     .breadcrumb {
         font-size: 9px;
         white-space: nowrap;
+        flex: 1 1 auto;
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .topbar-actions {
+        gap: 8px;
+        flex-shrink: 0;
     }
 
     .add-session-btn {
